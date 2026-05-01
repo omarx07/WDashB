@@ -1,0 +1,5 @@
+sqlalchemy
+numpy
+pandas
+python-dotenv
+mysql-connector-python
